@@ -1,0 +1,10 @@
+version: '3.10'
+services:
+  nginx:
+    build: .
+    image: isdt:latest
+    ports:
+      - "443:443"
+    volumes:
+      - ./ssl:/etc/nginx/ssl
+      - ./down:/usr/share/nginx/html/down:ro
