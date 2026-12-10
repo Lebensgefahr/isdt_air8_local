@@ -2,7 +2,7 @@
 
 Image to simulate isdt update server with updated firmware for ISDT air8
 
-##Steps:
+## Steps:
 
 1. add hosts record `127.0.0.1 www.isdt.co` to hosts files (osx: `/etc/hosts`, windows: `C:\Windows\System32\drivers\etc\hosts`)
 2. start docker container that will serve firmware `docker compose build && docker compose up`
